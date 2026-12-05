@@ -1,0 +1,17 @@
+{
+  "name": "mineflayer-afk-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AFK-бот Dianka для russiarus.aternos.me - держит сервер онлайн, иногда прыгает",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.39.0",
+    "mineflayer-pathfinder": "^2.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
